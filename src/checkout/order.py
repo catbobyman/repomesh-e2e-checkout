@@ -17,9 +17,10 @@ def order_summary(
         shipping=shipping,
         discount_rate=discount_rate,
         tax_rate=tax_rate,
+        currency=currency,
     )
     return {
         "total": priced.amount,
-        "currency": "USD",
+        "currency": priced.currency,
         "line_count": len(items),
     }
